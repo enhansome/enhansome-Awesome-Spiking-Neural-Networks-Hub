@@ -1721,7 +1721,7 @@
                 "open_issues": 11,
                 "owner": "BICLab",
                 "repo": "SpikingBrain-7B",
-                "stars": 1466,
+                "stars": 1467,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -1742,7 +1742,7 @@
                 "open_issues": 6,
                 "owner": "ridgerchu",
                 "repo": "SpikeGPT",
-                "stars": 910,
+                "stars": 911,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -1960,7 +1960,7 @@
                     "open_issues": 11,
                     "owner": "ChFrenkel",
                     "repo": "ODIN",
-                    "stars": 243,
+                    "stars": 244,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:35:41.325Z"
@@ -3041,7 +3041,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T09:38:42Z",
-                "open_issues": 128,
+                "open_issues": 131,
                 "owner": "fangwei123456",
                 "repo": "spikingjelly",
                 "stars": 2189,
@@ -3104,7 +3104,7 @@
                 "open_issues": 81,
                 "owner": "norse",
                 "repo": "norse",
-                "stars": 828,
+                "stars": 827,
                 "topics": [
                   "autograd",
                   "deep-learning",
@@ -3754,7 +3754,7 @@
                 "open_issues": 11,
                 "owner": "BICLab",
                 "repo": "SpikingBrain-7B",
-                "stars": 1466,
+                "stars": 1467,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -3775,7 +3775,7 @@
                 "open_issues": 6,
                 "owner": "ridgerchu",
                 "repo": "SpikeGPT",
-                "stars": 910,
+                "stars": 911,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -4485,7 +4485,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T09:38:42Z",
-                    "open_issues": 128,
+                    "open_issues": 131,
                     "owner": "fangwei123456",
                     "repo": "spikingjelly",
                     "stars": 2189,
@@ -4513,7 +4513,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T09:38:42Z",
-                    "open_issues": 128,
+                    "open_issues": 131,
                     "owner": "fangwei123456",
                     "repo": "spikingjelly",
                     "stars": 2189,
@@ -4682,7 +4682,7 @@
                     "id": 92194184,
                     "language": "Java",
                     "license": "LGPL-2.1",
-                    "last_commit": "2026-11-27T19:16:15Z",
+                    "last_commit": "2026-11-28T19:36:29Z",
                     "open_issues": 0,
                     "owner": "SensorsINI",
                     "repo": "jaer",
@@ -4706,7 +4706,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:48:42.848Z",
+    "last_updated": "2026-11-28T21:49:08.227Z",
     "original_repository_info": {
       "archived": false,
       "description": "The comprehensive bilingual (EN/中文) hub for Spiking Neural Networks — 340+ papers, models, neuromorphic hardware, datasets, tools & research groups.",
