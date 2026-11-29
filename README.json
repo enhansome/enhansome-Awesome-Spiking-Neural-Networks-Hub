@@ -1209,7 +1209,7 @@
                     "open_issues": 7,
                     "owner": "TheBrainLab",
                     "repo": "Spikingformer",
-                    "stars": 156,
+                    "stars": 157,
                     "topics": [
                       "3rd-generation-of-artificial-neural-networks",
                       "binary",
@@ -1721,7 +1721,7 @@
                 "open_issues": 11,
                 "owner": "BICLab",
                 "repo": "SpikingBrain-7B",
-                "stars": 1467,
+                "stars": 1468,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -3072,7 +3072,7 @@
                 "open_issues": 75,
                 "owner": "jeshraghian",
                 "repo": "snntorch",
-                "stars": 2109,
+                "stars": 2111,
                 "topics": [
                   "machine-learning",
                   "neural-networks",
@@ -3363,8 +3363,8 @@
                 "id": 33933892,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-24T11:23:31Z",
-                "open_issues": 228,
+                "last_commit": "2026-11-29T11:23:50Z",
+                "open_issues": 227,
                 "owner": "nest",
                 "repo": "nest-simulator",
                 "stars": 678,
@@ -3754,7 +3754,7 @@
                 "open_issues": 11,
                 "owner": "BICLab",
                 "repo": "SpikingBrain-7B",
-                "stars": 1467,
+                "stars": 1468,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -3968,7 +3968,7 @@
                 "open_issues": 7,
                 "owner": "TheBrainLab",
                 "repo": "Spikingformer",
-                "stars": 156,
+                "stars": 157,
                 "topics": [
                   "3rd-generation-of-artificial-neural-networks",
                   "binary",
@@ -4599,7 +4599,7 @@
                     "open_issues": 75,
                     "owner": "jeshraghian",
                     "repo": "snntorch",
-                    "stars": 2109,
+                    "stars": 2111,
                     "topics": [
                       "machine-learning",
                       "neural-networks",
@@ -4682,7 +4682,7 @@
                     "id": 92194184,
                     "language": "Java",
                     "license": "LGPL-2.1",
-                    "last_commit": "2026-11-28T19:36:29Z",
+                    "last_commit": "2026-11-28T23:37:33Z",
                     "open_issues": 0,
                     "owner": "SensorsINI",
                     "repo": "jaer",
@@ -4706,7 +4706,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:49:08.227Z",
+    "last_updated": "2026-11-29T21:52:13.277Z",
     "original_repository_info": {
       "archived": false,
       "description": "The comprehensive bilingual (EN/中文) hub for Spiking Neural Networks — 340+ papers, models, neuromorphic hardware, datasets, tools & research groups.",
