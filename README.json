@@ -363,7 +363,7 @@
                     "open_issues": 6,
                     "owner": "putshua",
                     "repo": "ANN_SNN_QCFS",
-                    "stars": 44,
+                    "stars": 45,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:35:41.325Z"
@@ -1274,7 +1274,7 @@
                     "open_issues": 1,
                     "owner": "BICLab",
                     "repo": "Spike-Driven-Transformer-V3",
-                    "stars": 121,
+                    "stars": 122,
                     "topics": [
                       "neuromorphic-computing",
                       "spiking-neural-network"
@@ -1721,7 +1721,7 @@
                 "open_issues": 11,
                 "owner": "BICLab",
                 "repo": "SpikingBrain-7B",
-                "stars": 1468,
+                "stars": 1469,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -1960,7 +1960,7 @@
                     "open_issues": 11,
                     "owner": "ChFrenkel",
                     "repo": "ODIN",
-                    "stars": 244,
+                    "stars": 245,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:35:41.325Z"
@@ -2769,7 +2769,7 @@
                 "open_issues": 4,
                 "owner": "philshiu",
                 "repo": "Drosophila_brain_model",
-                "stars": 421,
+                "stars": 422,
                 "topics": []
               },
               "first_seen": "2026-10-12T22:10:45.438Z"
@@ -3016,7 +3016,7 @@
                 "open_issues": 10,
                 "owner": "NeuroBench",
                 "repo": "neurobench",
-                "stars": 150,
+                "stars": 152,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -3040,8 +3040,8 @@
                 "id": 228557692,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T03:42:57Z",
-                "open_issues": 127,
+                "last_commit": "2026-12-02T09:19:52Z",
+                "open_issues": 126,
                 "owner": "fangwei123456",
                 "repo": "spikingjelly",
                 "stars": 2190,
@@ -3072,7 +3072,7 @@
                 "open_issues": 75,
                 "owner": "jeshraghian",
                 "repo": "snntorch",
-                "stars": 2113,
+                "stars": 2114,
                 "topics": [
                   "machine-learning",
                   "neural-networks",
@@ -3104,7 +3104,7 @@
                 "open_issues": 82,
                 "owner": "norse",
                 "repo": "norse",
-                "stars": 827,
+                "stars": 828,
                 "topics": [
                   "autograd",
                   "deep-learning",
@@ -3284,7 +3284,7 @@
                 "language": "Python",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-30T10:27:52Z",
-                "open_issues": 11,
+                "open_issues": 12,
                 "owner": "ANNarchy",
                 "repo": "ANNarchy",
                 "stars": 46,
@@ -3334,7 +3334,7 @@
                 "open_issues": 242,
                 "owner": "brian-team",
                 "repo": "brian2",
-                "stars": 1265,
+                "stars": 1266,
                 "topics": [
                   "biological-simulations",
                   "brian",
@@ -3363,8 +3363,8 @@
                 "id": 33933892,
                 "language": "C++",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T19:52:51Z",
-                "open_issues": 228,
+                "last_commit": "2026-12-02T11:37:13Z",
+                "open_issues": 230,
                 "owner": "nest",
                 "repo": "nest-simulator",
                 "stars": 678,
@@ -3394,7 +3394,7 @@
                 "language": "C++",
                 "license": "LGPL-2.1",
                 "last_commit": "2026-11-24T13:34:11Z",
-                "open_issues": 56,
+                "open_issues": 60,
                 "owner": "genn-team",
                 "repo": "genn",
                 "stars": 287,
@@ -3451,7 +3451,7 @@
                 "open_issues": 31,
                 "owner": "BrainCog-X",
                 "repo": "Brain-Cog",
-                "stars": 680,
+                "stars": 681,
                 "topics": [
                   "brain-inspired-ai",
                   "brain-inspired-computation",
@@ -3495,8 +3495,8 @@
                 "id": 10118611,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-19T23:25:21Z",
-                "open_issues": 112,
+                "last_commit": "2026-12-01T17:45:58Z",
+                "open_issues": 114,
                 "owner": "NeuralEnsemble",
                 "repo": "PyNN",
                 "stars": 315,
@@ -3544,8 +3544,8 @@
                 "id": 661110494,
                 "language": "Jupyter Notebook",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-30T20:22:21Z",
-                "open_issues": 37,
+                "last_commit": "2026-12-01T08:39:41Z",
+                "open_issues": 35,
                 "owner": "neuromorphs",
                 "repo": "NIR",
                 "stars": 198,
@@ -3628,7 +3628,7 @@
                 "open_issues": 23,
                 "owner": "SensorsINI",
                 "repo": "v2e",
-                "stars": 504,
+                "stars": 505,
                 "topics": [
                   "event-camera",
                   "pytorch",
@@ -3754,7 +3754,7 @@
                 "open_issues": 11,
                 "owner": "BICLab",
                 "repo": "SpikingBrain-7B",
-                "stars": 1468,
+                "stars": 1469,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -4003,7 +4003,7 @@
                 "open_issues": 1,
                 "owner": "BICLab",
                 "repo": "Spike-Driven-Transformer-V3",
-                "stars": 121,
+                "stars": 122,
                 "topics": [
                   "neuromorphic-computing",
                   "spiking-neural-network"
@@ -4119,7 +4119,7 @@
                 "open_issues": 6,
                 "owner": "putshua",
                 "repo": "ANN_SNN_QCFS",
-                "stars": 44,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:35:41.325Z"
@@ -4161,7 +4161,7 @@
                 "open_issues": 3,
                 "owner": "TheBrainLab",
                 "repo": "Awesome-Spiking-Neural-Networks",
-                "stars": 862,
+                "stars": 863,
                 "topics": [
                   "3rd-generation-of-artificial-neural-networks",
                   "awesome",
@@ -4484,8 +4484,8 @@
                     "id": 228557692,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T03:42:57Z",
-                    "open_issues": 127,
+                    "last_commit": "2026-12-02T09:19:52Z",
+                    "open_issues": 126,
                     "owner": "fangwei123456",
                     "repo": "spikingjelly",
                     "stars": 2190,
@@ -4512,8 +4512,8 @@
                     "id": 228557692,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T03:42:57Z",
-                    "open_issues": 127,
+                    "last_commit": "2026-12-02T09:19:52Z",
+                    "open_issues": 126,
                     "owner": "fangwei123456",
                     "repo": "spikingjelly",
                     "stars": 2190,
@@ -4544,7 +4544,7 @@
                     "open_issues": 31,
                     "owner": "BrainCog-X",
                     "repo": "Brain-Cog",
-                    "stars": 680,
+                    "stars": 681,
                     "topics": [
                       "brain-inspired-ai",
                       "brain-inspired-computation",
@@ -4599,7 +4599,7 @@
                     "open_issues": 75,
                     "owner": "jeshraghian",
                     "repo": "snntorch",
-                    "stars": 2113,
+                    "stars": 2114,
                     "topics": [
                       "machine-learning",
                       "neural-networks",
@@ -4656,7 +4656,7 @@
                     "language": "C++",
                     "license": "LGPL-2.1",
                     "last_commit": "2026-11-24T13:34:11Z",
-                    "open_issues": 56,
+                    "open_issues": 60,
                     "owner": "genn-team",
                     "repo": "genn",
                     "stars": 287,
@@ -4682,7 +4682,7 @@
                     "id": 92194184,
                     "language": "Java",
                     "license": "LGPL-2.1",
-                    "last_commit": "2026-11-28T23:37:33Z",
+                    "last_commit": "2026-12-01T08:19:40Z",
                     "open_issues": 0,
                     "owner": "SensorsINI",
                     "repo": "jaer",
@@ -4706,7 +4706,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:48:58.201Z",
+    "last_updated": "2026-12-02T12:32:27.889Z",
     "original_repository_info": {
       "archived": false,
       "description": "The comprehensive bilingual (EN/中文) hub for Spiking Neural Networks — 340+ papers, models, neuromorphic hardware, datasets, tools & research groups.",
